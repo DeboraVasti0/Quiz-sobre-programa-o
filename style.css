@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Amarna:ital,wght@0,100..700;1,100..700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+   background-color: #f5d5e0;
+   color: #210635;
+   font-family: 'Amarna', sans-serif;
+}    
+
+header {
+    padding: 2rem;
+    background-color: #7b337e;
+    text-align: center;
+}
+
+main {
+    padding: 2rem; 
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+h2 {
+    color: #210635;
+}
+
+input[type="radio"], input[type="checkbox"]{
+    accent-color: #6667ab;
+}
+
+input[type="text"], input[type="email"], input[type="password"], input[type="date"] {
+    width:100%;
+    padding: 0.6rem;
+    border: 2px solid #6667ab;
+    outline: none;
+    border-radius: 5px;
+    background-color: transparent;
+}
+
+input::placeholder {
+    color: #6667ab;
+}
+
+input[type="date"] {
+    background-color: transparent;
+    color: #6667ab;
+    border: 2px solid #6667ab;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+select {
+    width: 100%;
+    padding: 0.6rem;
+    border: 2px solid #6667ab;
+    border-radius: 5px;
+    background-color: transparent;
+    color: #6667ab;
+    outline: none;
+}
+
+img {
+    width: 10rem;
+    border-radius: 50px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 2px solid #420d4b;
+}
+
+th, td {
+    border: 2px solid #420d4b;
+    padding: 8px;
+}
+
+th {
+    background-color: #f5d5e0;
+    color: #7b337e;
+}
+
+td {
+    background-color: #f5d5e0;
+    color: #7b337e;
+}
+
+details {
+    background-color: #1f021ea7;
+    padding: 1rem;
+    border-radius: 5px;
+    border: 2px solid #CC9BB4;
+}
+
+summary {
+    color: #f5d5e0;
+    margin: 0.5rem;
+    cursor: pointer;
+}
+
+ol {
+    margin-left: 1.5rem;
+}
+
+ol li {
+    padding: 0.2rem;
+}
+
+fieldset {
+    border: 2px solid #6667ab;
+    padding: 1rem;
+    border-radius: 5px;
+}
+
+legend {
+    padding: 0 0.5rem;
+    color: #210635;
+}
+
+textarea {
+    background-color: #f5d5e0;
+    outline: none;
+    border: 2px solid #6667ab;
+    border-radius: 5px;
+    background-color: transparent;
+}
+
+input[type="submit"], button {
+    background-color: #7b337e;
+    color: #f5d5e0;
+    border: none;
+    padding: 0.8rem ;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Amarna', sans-serif;
+}
+
+footer {
+    background-color: #f5d5e0;
+    padding: 2rem;
+    text-align: center;
+}
+
+footer a {
+    color: #7b337e;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.paragrafo-footer {
+    color: #7b337e;
+}
