@@ -41,11 +41,5 @@ Cada seção foi construída utilizando apenas HTML e CSS, para reforçar conhec
 - **Google Fonts** — Tipografia Poppins  
 - **Semântica HTML** — Uso de `section`, `header`, `main`, `footer`, `fieldset`, `legend`, etc.
 
----
 
-## 🖼 Prévia do Projeto
-
-*(Insira aqui prints quando quiser)*
-
-Exemplo de como adicionar:
 
